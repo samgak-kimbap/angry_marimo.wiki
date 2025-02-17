@@ -1,4 +1,6 @@
-Welcome to the angry_marimo wiki!
+
+<img width="711" alt="image" src="https://github.com/user-attachments/assets/f53e21da-be58-4001-9575-a5b29fa36b3f" />
+
 
 ### 한국인은 외롭다...
 *최근 한 달 동안 **‘외로움’을 느낀 적이 있냐는 질문에 응답자의 72%가 외로움을 경험했다**고 답했다. 5년 전인 2018년 4월 한국리서치 ‘여론 속의 여론’팀이 동일한 방식으로 질문한 결과 77%가 외로움을 느낀다고 답한 것과 유사한 수준이다.*
