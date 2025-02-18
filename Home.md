@@ -1,5 +1,4 @@
-
-<img width="711" alt="image" src="https://github.com/user-attachments/assets/f53e21da-be58-4001-9575-a5b29fa36b3f" />
+<img width="1003" alt="image" src="https://github.com/user-attachments/assets/c2e869ff-d9ff-4251-9a79-49cb966c52a6" />
 
 # 🌱 Angry Marimo: 디지털 외로움 해결 프로젝트
 
