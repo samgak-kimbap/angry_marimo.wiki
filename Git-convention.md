@@ -15,6 +15,12 @@
 | 🚚 | 파일명 수정, 파일 이동 |
 
 
+### Branch
+```
+feat/auth_#2
+```
+
+
 ### PR
 ```markdown
 ## title #issue
