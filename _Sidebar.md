@@ -21,4 +21,3 @@
 
 ## 📄 Meeting notes
 - [2025 - 02 - 26 (수) / 중간 멘토링](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/angry_marimo/wiki/2025%E2%80%9002%E2%80%9026-(%EC%88%98)-%E2%80%90-%EC%A4%91%EA%B0%84-%EB%A9%98%ED%86%A0%EB%A7%81)
-- [2025 ‐ 02 ‐ 03 (월)](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/haru-damu/wiki/2025-%E2%80%90-02-%E2%80%90-03-(%EC%9B%94))
