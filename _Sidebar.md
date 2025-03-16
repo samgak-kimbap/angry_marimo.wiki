@@ -5,6 +5,7 @@
 ## 🍐 About Project
 - [Introduction](Home)
 - [기획 PPT](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/angry_marimo/wiki/%EA%B8%B0%ED%9A%8D-%EB%B0%9C%ED%91%9C-PPT-2025%E2%80%9002%E2%80%9018-(%ED%99%94))
+- [발표 PPT](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/angry_marimo/wiki/%EB%B0%9C%ED%91%9C-PPT)
 - [Skills](Skills)
 - [Folder structure](Folder-structure)
 - [ERD](ERD)
